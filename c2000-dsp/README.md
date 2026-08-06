@@ -60,22 +60,4 @@ Only the FFT butterfly core is fixed-point. The test program still uses
 `sin/cos` for data/twiddle generation and `sqrt(double)` for magnitude, so this
 is not presented as a completely floating-point-free application.
 
-## Build structure
-
-- [`dma_ping_pong/`](dma_ping_pong/) — CCS project, DMA source, linker command
-  files, target configuration, device support, and TI driverlib.
-- [`q15_fft/`](q15_fft/) — CCS project, FFT source, Q15 complex type, twiddle
-  header, linker command file, and target configuration.
-
-Import the appropriate `.project` into Code Composer Studio, confirm the actual
-board/target configuration, then rebuild. `Debug/`, index, and generated object
-files are excluded. TI device-support/driverlib files retain their original
-headers and are dependencies rather than personal contributions.
-
-## Contribution boundary
-
-My recorded individual work covers the DMA dataflow, channel configuration,
-buffer management, Timer0 trigger, ISR switching/termination, and the Q15 FFT
-implementation/scaling. Other coursework parts are not included as personal
-claims.
 
