@@ -1,0 +1,162 @@
+{
+  "detected_at_utc": "2026-03-21T10:21:50Z",
+  "toolchain": {
+    "openlane_flavor": "unavailable_during_stage0",
+    "openlane": {
+      "available": false,
+      "path": null,
+      "version": null
+    },
+    "openroad": {
+      "available": false,
+      "path": null,
+      "version": null
+    },
+    "yosys": {
+      "available": false,
+      "path": null,
+      "version": null
+    },
+    "iverilog": {
+      "available": true,
+      "path": "/usr/bin/iverilog",
+      "version": [
+        "Icarus Verilog version 12.0 (stable) ()",
+        "",
+        "Copyright (c) 2000-2021 Stephen Williams (steve@icarus.com)",
+        "",
+        "  This program is free software; you can redistribute it and/or modify",
+        "  it under the terms of the GNU General Public License as published by",
+        "  the Free Software Foundation; either version 2 of the License, or",
+        "  (at your option) any later version."
+      ]
+    },
+    "python": {
+      "available": true,
+      "path": "/usr/bin/python3",
+      "version": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]"
+    }
+  },
+  "pdk": {
+    "value": null,
+    "status": "pending",
+    "reason": "Read from environment only during STAGE0."
+  },
+  "standard_cell_library": {
+    "value": null,
+    "status": "pending",
+    "reason": "Read from environment only during STAGE0."
+  },
+  "target_clock_ns": {
+    "value": 10.0,
+    "status": "provisional",
+    "reason": "Seeded from the cocotb test clock period in tests/owner1/test_gemm_core.py because no OpenLane run has been performed yet."
+  },
+  "floorplan": {
+    "utilization": {
+      "value": null,
+      "status": "unavailable",
+      "reason": "No OpenLane configuration has been materialized in STAGE0."
+    },
+    "density": {
+      "value": null,
+      "status": "unavailable",
+      "reason": "Needs stage-level OpenLane configs."
+    }
+  },
+  "placement_strategy": {
+    "value": null,
+    "status": "unavailable",
+    "reason": "Toolchain not available enough to freeze a strategy in STAGE0."
+  },
+  "cts": {
+    "enabled": null,
+    "status": "unavailable",
+    "reason": "CTS policy must be frozen against the actual OpenLane flavor before STAGE1."
+  },
+  "resizer_timing_repair": {
+    "post_gpl": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "post_cts": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "post_grt": {
+      "value": null,
+      "status": "unavailable"
+    }
+  },
+  "routing_layers": {
+    "value": null,
+    "status": "unavailable",
+    "reason": "OpenROAD/OpenLane is not available in this environment during STAGE0."
+  },
+  "signoff_switches": {
+    "drc": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "lvs": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "antenna": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "ir_drop": {
+      "value": null,
+      "status": "unavailable"
+    }
+  },
+  "notes": [
+    "This is an initial freeze draft from STAGE0 only.",
+    "OpenLane, OpenROAD, and Yosys were not detected in PATH in this environment, so physical-flow fields are intentionally pending or unavailable."
+  ],
+  "frontend_probe_tool": "iverilog",
+  "stage3_core_defaults": {
+    "scope": "owner1_core_only",
+    "rtl_snapshot_tag": "owner1_flow_v2_20260426T233956Z",
+    "owner1_rtl_hashes": {
+      "rtl/owner1_flow_v2/gemm_core.v": "b7b4210e75fd5c76d7ba21b5deaf04fcb4e90dff8f0764d6258a0047afcd74cb",
+      "rtl/owner1_flow_v2/mac_array_pxp.v": "14986068fe8726b40a426f79920cecb9f413239d433542101dcadb61ea667071",
+      "rtl/owner1_flow_v2/pe_mac.v": "2011aad367c640dae398e4169c5d689a510237a1ec78a757e439ac33e5016f61"
+    },
+    "target_clock_ns": 10.0,
+    "clock_port": "clk",
+    "fp_core_util": 40,
+    "pl_target_density_pct": 55,
+    "run_cts": true,
+    "pdk_root": "/home/haoyu/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af",
+    "pdk": "sky130A",
+    "std_cell_library": "sky130_fd_sc_hd",
+    "toolchain_variant": "openlane2_python_module",
+    "notes": [
+      "These are the planned frozen settings for STAGE3 core-only runs.",
+      "Archived array outputs remain untouched while core rows are merged into extracted CSVs."
+    ]
+  },
+  "stage4_timing_sweep": {
+    "scope": "owner1_core_only",
+    "rtl_snapshot_tag": "owner1_flow_v2_20260426T233956Z",
+    "owner1_rtl_hashes": {
+      "rtl/owner1_flow_v2/gemm_core.v": "b7b4210e75fd5c76d7ba21b5deaf04fcb4e90dff8f0764d6258a0047afcd74cb",
+      "rtl/owner1_flow_v2/mac_array_pxp.v": "14986068fe8726b40a426f79920cecb9f413239d433542101dcadb61ea667071",
+      "rtl/owner1_flow_v2/pe_mac.v": "2011aad367c640dae398e4169c5d689a510237a1ec78a757e439ac33e5016f61"
+    },
+    "method": "postroute_sta_replay_with_existing_netlist_sdc_spef",
+    "baseline_clock_ns": 10.0,
+    "coarse_estimation": "worst setup slack from STAGE3 signoff metrics",
+    "fine_validation_step_ns": 0.25,
+    "notes": [
+      "STAGE4 timing sweep reuses the frozen STAGE3 post-route implementation and does not rerun PnR.",
+      "Sweep closure is validated with actual OpenSTA replays around the predicted threshold for each design point."
+    ]
+  },
+  "stage4_default_power": {
+    "method": "parse_existing_openlane_postroute_power_reports",
+    "label": "default_tool_report_only"
+  }
+}

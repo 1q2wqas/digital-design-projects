@@ -1,0 +1,48 @@
+{
+  "core__broadcast": {
+    "candidate_top_modules": [
+      "gemm_core"
+    ],
+    "explicit_source_files": [
+      "rtl/owner1_broadcast/pe_mac.v",
+      "rtl/owner1_broadcast/mac_array_pxp.v",
+      "rtl/owner1_broadcast/gemm_core.v"
+    ],
+    "explicit_include_dirs_ordered": [
+      "rtl/owner1_broadcast"
+    ],
+    "recommended_defines": [
+      "ACCEL_P=<P>"
+    ],
+    "recommended_parameterization_method": "compile_define_ACCEL_P",
+    "frozen_include_dirs": [
+      "openlane_cmp/frozen_includes/broadcast",
+      "openlane_cmp/frozen_includes/shared"
+    ],
+    "ambiguous_dependencies": [],
+    "build_blockers": []
+  },
+  "core__flow": {
+    "candidate_top_modules": [
+      "gemm_core"
+    ],
+    "explicit_source_files": [
+      "rtl/owner1_flow_v2/pe_mac.v",
+      "rtl/owner1_flow_v2/mac_array_pxp.v",
+      "rtl/owner1_flow_v2/gemm_core.v"
+    ],
+    "explicit_include_dirs_ordered": [
+      "rtl/include"
+    ],
+    "recommended_defines": [
+      "ACCEL_P=<P>"
+    ],
+    "recommended_parameterization_method": "compile_define_ACCEL_P",
+    "frozen_include_dirs": [
+      "openlane_cmp/frozen_includes/flow",
+      "openlane_cmp/frozen_includes/shared"
+    ],
+    "ambiguous_dependencies": [],
+    "build_blockers": []
+  }
+}

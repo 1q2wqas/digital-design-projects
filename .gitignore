@@ -1,0 +1,45 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# AI/backend runtime state and credentials
+.env
+.env.*
+memory.json
+prompt.json
+api_costs.json
+metric_plots/
+
+# HDL simulation and implementation caches
+sim_build/
+*.vcd
+*.fst
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+
+# CCS/Eclipse generated outputs
+Debug/
+Release/
+CPU1_RAM/
+.metadata/
+*.obj
+*.out
+*.map
+

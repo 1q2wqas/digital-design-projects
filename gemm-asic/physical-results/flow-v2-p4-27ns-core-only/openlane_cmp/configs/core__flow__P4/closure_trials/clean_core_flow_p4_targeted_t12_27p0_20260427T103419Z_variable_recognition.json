@@ -1,0 +1,200 @@
+{
+  "run_tag": "clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z",
+  "valid_variable_recognition": true,
+  "checks": {
+    "CLOCK_PERIOD": {
+      "requested_value": 27.0,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/01-verilator-lint/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/02-checker-linttimingconstructs/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/03-checker-linterrors/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/04-checker-lintwarnings/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/05-yosys-jsonheader/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/06-yosys-synthesis/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/07-checker-yosysunmappedcells/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/08-checker-yosyssynthchecks/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/09-checker-netlistassignstatements/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/10-openroad-checksdcfiles/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/11-openroad-checkmacroinstances/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/12-openroad-staprepnr/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/13-openroad-floorplan/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/14-odb-checkmacroantennaproperties/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/15-odb-setpowerconnections/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/16-odb-manualmacroplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/17-openroad-cutrows/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/18-openroad-tapendcapinsertion/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/19-odb-addpdnobstructions/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/20-openroad-generatepdn/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/21-odb-removepdnobstructions/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/22-odb-addroutingobstructions/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/23-openroad-globalplacementskipio/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/24-openroad-ioplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/25-odb-customioplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/26-odb-applydeftemplate/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/27-openroad-globalplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/28-odb-writeverilogheader/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/29-checker-powergridviolations/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/30-openroad-stamidpnr/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/31-openroad-repairdesignpostgpl/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/32-odb-manualglobalplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/33-openroad-detailedplacement/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/34-openroad-cts/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/35-openroad-stamidpnr-1/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/37-openroad-stamidpnr-2/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/38-openroad-globalrouting/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/39-openroad-checkantennas/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/40-openroad-repairdesignpostgrt/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/41-odb-diodesonports/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/42-odb-heuristicdiodeinsertion/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/43-openroad-repairantennas/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/45-openroad-stamidpnr-3/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/46-openroad-detailedrouting/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/47-odb-removeroutingobstructions/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/48-openroad-checkantennas-1/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/49-checker-trdrc/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/50-odb-reportdisconnectedpins/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/51-checker-disconnectedpins/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/52-odb-reportwirelength/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/53-checker-wirelength/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/54-openroad-fillinsertion/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/55-odb-cellfrequencytables/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/56-openroad-rcx/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/57-openroad-stapostpnr/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/58-openroad-irdropreport/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/59-magic-streamout/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/60-klayout-streamout/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/61-magic-writelef/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/62-odb-checkdesignantennaproperties/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/63-klayout-xor/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/64-checker-xor/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/65-magic-drc/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/66-klayout-drc/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/67-checker-magicdrc/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/68-checker-klayoutdrc/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/69-magic-spiceextraction/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/70-checker-illegaloverlap/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/71-netgen-lvs/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/72-checker-lvs/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/73-checker-setupviolations/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/74-checker-holdviolations/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/75-checker-maxslewviolations/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/76-checker-maxcapviolations/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/77-misc-reportmanufacturability/config.json"
+      ],
+      "downstream_log_or_script_hits": [],
+      "recognized": true
+    },
+    "PL_RESIZER_ALLOW_SETUP_VIOS": {
+      "requested_value": false,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/openroad-resizertimingpostcts.log"
+      ],
+      "recognized": true
+    },
+    "GRT_RESIZER_ALLOW_SETUP_VIOS": {
+      "requested_value": false,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/openroad-resizertimingpostgrt.log"
+      ],
+      "recognized": true
+    },
+    "PL_TARGET_DENSITY_PCT": {
+      "requested_value": 42,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/23-openroad-globalplacementskipio/config.json",
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/27-openroad-globalplacement/config.json"
+      ],
+      "downstream_log_or_script_hits": [],
+      "recognized": true
+    },
+    "PL_RESIZER_HOLD_SLACK_MARGIN": {
+      "requested_value": 0.65,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/openroad-resizertimingpostcts.log"
+      ],
+      "recognized": true
+    },
+    "GRT_RESIZER_HOLD_SLACK_MARGIN": {
+      "requested_value": 0.65,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/openroad-resizertimingpostgrt.log"
+      ],
+      "recognized": true
+    },
+    "PL_RESIZER_HOLD_MAX_BUFFER_PCT": {
+      "requested_value": 100,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/36-openroad-resizertimingpostcts/openroad-resizertimingpostcts.log"
+      ],
+      "recognized": true
+    },
+    "GRT_RESIZER_HOLD_MAX_BUFFER_PCT": {
+      "requested_value": 100,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/44-openroad-resizertimingpostgrt/openroad-resizertimingpostgrt.log"
+      ],
+      "recognized": true
+    },
+    "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": {
+      "requested_value": 60,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/40-openroad-repairdesignpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "/home/haoyu/openlane2/openlane/scripts/openroad/repair_design_postgrt.tcl"
+      ],
+      "recognized": true
+    },
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": {
+      "requested_value": 50,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/40-openroad-repairdesignpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "/home/haoyu/openlane2/openlane/scripts/openroad/repair_design_postgrt.tcl"
+      ],
+      "recognized": true
+    },
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": {
+      "requested_value": 20,
+      "present_in_resolved": true,
+      "config_hits": [
+        "openlane_cmp/configs/core__flow__P4/runs/clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z/40-openroad-repairdesignpostgrt/config.json"
+      ],
+      "downstream_log_or_script_hits": [
+        "/home/haoyu/openlane2/openlane/scripts/openroad/repair_design_postgrt.tcl"
+      ],
+      "recognized": true
+    }
+  }
+}

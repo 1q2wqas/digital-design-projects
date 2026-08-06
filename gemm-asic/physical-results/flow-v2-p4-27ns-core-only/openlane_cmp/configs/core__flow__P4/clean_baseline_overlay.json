@@ -1,0 +1,59 @@
+{
+  "enabled": true,
+  "design_key": "core__flow__P4",
+  "top_module": "gemm_core",
+  "source_run_tag": "manual_core_flow_p4_stage3_retry2_20260426T234127Z",
+  "analysis_stage4_run_tag": "clean_core_flow_p4_analysis_20260427T001926Z",
+  "clean_target_clock_ns": 27.0,
+  "derived_sdc_path": "openlane_cmp/configs/core__flow__P4/clean_baseline_constraints.sdc",
+  "closure_profile": {
+    "RUN_POST_CTS_RESIZER_TIMING": true,
+    "RUN_POST_GRT_RESIZER_TIMING": true,
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "PL_RESIZER_ALLOW_SETUP_VIOS": false,
+    "GRT_RESIZER_ALLOW_SETUP_VIOS": false,
+    "PL_RESIZER_SETUP_SLACK_MARGIN": 0.1,
+    "GRT_RESIZER_SETUP_SLACK_MARGIN": 0.1,
+    "RUN_HEURISTIC_DIODE_INSERTION": true,
+    "DIODE_ON_PORTS": "in",
+    "RUN_ANTENNA_REPAIR": true,
+    "GRT_ANTENNA_ITERS": 10,
+    "GRT_ANTENNA_MARGIN": 50,
+    "DESIGN_REPAIR_MAX_WIRE_LENGTH": 800,
+    "PL_WIRE_LENGTH_COEF": 0.1,
+    "PL_TARGET_DENSITY_PCT": 42,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.65,
+    "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.65,
+    "PL_RESIZER_HOLD_MAX_BUFFER_PCT": 100,
+    "GRT_RESIZER_HOLD_MAX_BUFFER_PCT": 100,
+    "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 60,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 20
+  },
+  "notes": [
+    "This design-local closure overlay applies only to core__flow__P4.",
+    "rst_n is treated as an asynchronous control and will be excluded from normal setup/hold closure by the derived SDC.",
+    "All implementation tuning remains flow/SDC-only; RTL is intentionally untouched."
+  ],
+  "source_sdc_path": "openlane_cmp/configs/core__flow__P4/runs/manual_core_flow_p4_stage3_retry2_20260426T234127Z/final/sdc/gemm_core.sdc",
+  "primary_anchor_run_tag": "clean_core_flow_p4_direct_24p25_finalpush_20260427T044247Z",
+  "targeted_closure_trial": {
+    "trial_index": 12,
+    "run_tag": "clean_core_flow_p4_targeted_t12_27p0_20260427T103419Z",
+    "variant_label": "internal_density42_setup_protected_hold065_t12",
+    "parameters": {
+      "clock_ns": 27.0,
+      "density_pct": 42,
+      "hold_margin": 0.65,
+      "hold_buffer_pct": 100,
+      "wire_length": 60,
+      "slew_pct": 50,
+      "cap_pct": 20
+    },
+    "branch": "internal_density40",
+    "notes": [
+      "Trial 3/4 are combined closure-seeking trials, not single-factor attribution trials.",
+      "RTL is intentionally untouched; only Flow/SDC/config/floorplan knobs are changed."
+    ]
+  }
+}
