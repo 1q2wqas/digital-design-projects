@@ -1,9 +1,7 @@
 # GEMM ASIC Accelerator and Backend Optimisation
 
 This project combines a Caravel-style signed-INT8 GEMM accelerator with an
-AI-assisted OpenLane optimisation workflow. The hardware and backend are related
-parts of the same team project, but they remain separate tools in this snapshot.
-
+AI-assisted OpenLane optimisation workflow.
 ## Complete team system
 
 The default logical operation is an 8 x 8 matrix multiplication:
