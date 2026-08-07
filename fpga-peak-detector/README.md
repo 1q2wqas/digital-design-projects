@@ -23,10 +23,7 @@ The command protocol supports:
 - upper/lower-case commands, character echo, CR/LF handling, and invalid-input
   feedback.
 
-## My Command Processor work
-
-My primary responsibility was the UART-connected command-processing FSM in
-[`final_submission/Command Processor.vhd`](final_submission/Command%20Processor.vhd).
+## Command Processor work
 The collaborative final module contains about 37 states covering:
 
 - ASCII command parsing and three-digit length collection;
